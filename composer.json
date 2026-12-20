@@ -1,0 +1,58 @@
+{
+    "name": "transcriptfetch/neuron-ai",
+    "description": "TranscriptFetch toolkit for Neuron AI: YouTube, TikTok and Instagram transcripts, video search, channels and playlists as tools for your PHP agents.",
+    "type": "library",
+    "keywords": [
+        "neuron-ai",
+        "neuron",
+        "ai-agents",
+        "agent-tools",
+        "toolkit",
+        "transcriptfetch",
+        "youtube-transcript",
+        "tiktok-transcript",
+        "instagram-transcript",
+        "transcript-api",
+        "llm"
+    ],
+    "homepage": "https://transcriptfetch.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TranscriptFetch",
+            "email": "support@transcriptfetch.com",
+            "homepage": "https://transcriptfetch.com"
+        }
+    ],
+    "support": {
+        "email": "support@transcriptfetch.com",
+        "docs": "https://transcriptfetch.com/docs",
+        "issues": "https://github.com/TranscriptFetch/neuron-ai-transcriptfetch/issues",
+        "source": "https://github.com/TranscriptFetch/neuron-ai-transcriptfetch"
+    },
+    "require": {
+        "php": "^8.1",
+        "neuron-core/neuron-ai": "^4.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TranscriptFetch\\NeuronAI\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TranscriptFetch\\NeuronAI\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
