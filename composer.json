@@ -27,8 +27,8 @@
     "support": {
         "email": "support@transcriptfetch.com",
         "docs": "https://transcriptfetch.com/docs",
-        "issues": "https://github.com/TranscriptFetch/neuron-ai-transcriptfetch/issues",
-        "source": "https://github.com/TranscriptFetch/neuron-ai-transcriptfetch"
+        "issues": "https://github.com/TranscriptFetch/neuron-ai/issues",
+        "source": "https://github.com/TranscriptFetch/neuron-ai"
     },
     "require": {
         "php": "^8.1",

@@ -1,6 +1,6 @@
 # TranscriptFetch toolkit for Neuron AI
 
-[![Tests](https://github.com/TranscriptFetch/neuron-ai-transcriptfetch/actions/workflows/tests.yml/badge.svg)](https://github.com/TranscriptFetch/neuron-ai-transcriptfetch/actions/workflows/tests.yml)
+[![Tests](https://github.com/TranscriptFetch/neuron-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/TranscriptFetch/neuron-ai/actions/workflows/tests.yml)
 [![Packagist](https://img.shields.io/packagist/v/transcriptfetch/neuron-ai)](https://packagist.org/packages/transcriptfetch/neuron-ai)
 
 Give your [Neuron AI](https://docs.neuron-ai.dev) agents the words of any YouTube, TikTok or Instagram video. This toolkit adds five tools backed by the [TranscriptFetch](https://transcriptfetch.com/?utm_source=github&utm_medium=integration&utm_campaign=neuron-ai-transcriptfetch) API: transcripts (with AI transcription when a video has no captions), video search, channel and profile listings, and playlists.
