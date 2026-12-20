@@ -20,7 +20,7 @@ use TranscriptFetch\NeuronAI\Tools\SearchVideosTool;
  */
 class TranscriptFetchToolkit extends AbstractToolkit
 {
-    public const VERSION = '1.0.0';
+    public const VERSION = '1.0.1';
 
     /**
      * @param string $key TranscriptFetch API key (tf_live_...), from https://transcriptfetch.com/dashboard
